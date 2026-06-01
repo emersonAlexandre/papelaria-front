@@ -1,0 +1,51 @@
+.field { display: flex; flex-direction: column; gap: 7px; }
+
+.label {
+  font-family: 'Roboto', sans-serif;
+  font-size: var(--fs-field);
+  font-weight: var(--fw-regular);
+  color: var(--ink-900);
+}
+
+.required { color: var(--petrol-700); margin-left: 2px; }
+
+.input {
+  height: 44px;
+  padding: 0 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-0);
+  border: 0.5px solid var(--line-300);
+  box-shadow: var(--shadow-input);
+  color: var(--ink-500);
+  font-family: 'Roboto', sans-serif;
+  font-size: var(--fs-field);
+  font-weight: var(--fw-regular);
+  transition: border-color .15s, box-shadow .15s;
+  width: 100%;
+  outline: none;
+}
+
+.input:focus {
+  border: 1px solid var(--green-700);
+  box-shadow: var(--shadow-input);
+}
+
+.input::placeholder {
+  color: var(--line-300);
+  font-weight: var(--fw-bold);
+}
+
+.inputError { border-color: var(--red-600); }
+.inputError:focus { border-color: var(--red-600); }
+
+.select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23888888' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+.hint  { font-size: 13px; color: var(--ink-400); }
+.error { font-size: 13px; color: var(--red-600); }

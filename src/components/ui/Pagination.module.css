@@ -1,0 +1,30 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  gap: 16px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.info { font-size: 14px; color: var(--ink-400); }
+
+.controls { display: flex; gap: 4px; }
+
+.btn {
+  width: 32px; height: 32px;
+  border-radius: var(--radius-sm);
+  border: 0.5px solid var(--line-300);
+  background: var(--surface-0);
+  color: var(--ink-650);
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+  cursor: pointer;
+  transition: all .12s;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: var(--shadow-input);
+}
+
+.btn:hover:not(:disabled) { border-color: var(--petrol-700); color: var(--petrol-700); }
+.btn:disabled { opacity: .4; cursor: not-allowed; }
+.active { background: var(--petrol-700); color: #fff; border-color: var(--petrol-700); }

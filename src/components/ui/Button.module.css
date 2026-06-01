@@ -1,0 +1,122 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  font-family: 'Roboto', sans-serif;
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-body);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .12s, transform .06s;
+}
+
+.md {
+  padding: 12px 23px;
+  border-radius: var(--radius-sm);
+}
+
+.sm {
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-field);
+}
+
+.lg {
+  padding: 11px 28px;
+  border-radius: var(--radius-sm);
+  font-size: 18px;
+}
+
+/* Primary: dark petrol — "Inserir nova Venda" */
+.primary {
+  background: var(--petrol-700);
+  color: #fff;
+  box-shadow: var(--shadow-input);
+}
+
+.primary:hover:not(:disabled) {
+  background: #01666D;
+}
+
+.primary:active:not(:disabled) {
+  background: #00474C;
+  transform: translateY(1px);
+}
+
+.primary:disabled {
+  background: #2B7D83;
+  box-shadow: 0px 1px 1px 0px #0000000D;
+}
+
+/* Secondary / Outline: "Cancelar", "Não" */
+.secondary {
+  background: #fff;
+  color: var(--green-600);
+  border: 1px solid var(--petrol-700);
+  border-radius: var(--radius-md);
+}
+
+.secondary:hover:not(:disabled) {
+  background: #F1F8F5;
+}
+
+/* Fill: modal confirm — "Sim", "Excluir" */
+.fill {
+  background: var(--green-600);
+  color: #fff;
+  border: 1px solid var(--green-600);
+  border-radius: var(--radius-md);
+}
+
+.fill:hover:not(:disabled) {
+  background: #157a50;
+}
+
+/* Danger (kept for compat, maps to fill visually) */
+.danger {
+  background: var(--green-600);
+  color: #fff;
+  border: 1px solid var(--green-600);
+  border-radius: var(--radius-md);
+}
+
+.danger:hover:not(:disabled) {
+  background: #157a50;
+}
+
+/* Ghost */
+.ghost {
+  background: transparent;
+  color: var(--ink-650);
+}
+
+.ghost:hover:not(:disabled) {
+  background: var(--surface-100);
+}
+
+.btn:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, .4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin .6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+}

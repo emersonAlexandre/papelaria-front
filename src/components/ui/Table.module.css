@@ -1,0 +1,74 @@
+.wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Roboto', sans-serif;
+  font-size: var(--fs-body);
+}
+
+/* Header row */
+.th {
+  padding: 0 12px 11px;
+  text-align: left;
+  font-weight: var(--fw-bold);
+  font-size: 18px;
+  color: var(--ink-900);
+  border-bottom: 1px solid var(--ink-400);
+  white-space: nowrap;
+  background: none;
+}
+
+.th:first-child {
+  padding-left: 0;
+}
+
+.th:last-child {
+  padding-right: 0;
+}
+
+/* Sortable (visual only, no sort UI shown in DS) */
+.sortable {
+  cursor: default;
+}
+
+.sorted {
+  color: var(--ink-900);
+}
+
+.sortIcon {
+  display: none;
+}
+
+/* Data cells */
+.td {
+  padding: 13px 12px;
+  border-bottom: 1px solid #e2e2e2;
+  color: var(--ink-900);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-regular);
+  vertical-align: middle;
+}
+
+.td:first-child {
+  padding-left: 0;
+}
+
+.td:last-child {
+  padding-right: 0;
+}
+
+.tr:last-child .td {
+  border-bottom: none;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover .td {
+  background: none;
+}
