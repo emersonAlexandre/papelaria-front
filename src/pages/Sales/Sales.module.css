@@ -1,0 +1,121 @@
+.page {
+  min-height: calc(100vh - 87px);
+  background: var(--surface-50);
+}
+
+.content {
+  padding: 34px 48px;
+}
+
+/* ── Section header: h2 + button ── */
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.h2 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--petrol-700);
+  margin: 0;
+}
+
+/* ── Row actions (Opções col) ── */
+.rowActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.linkBtn {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 600;
+  font-size: var(--fs-body);
+  color: var(--petrol-700);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  white-space: nowrap;
+  transition: opacity .12s;
+}
+
+.linkBtn:hover:not(:disabled) {
+  opacity: .75;
+}
+
+.linkBtn:disabled {
+  opacity: .55;
+  cursor: default;
+}
+
+.iconAction {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+  opacity: 1;
+  transition: opacity .12s;
+}
+
+.iconAction:hover {
+  opacity: .7;
+}
+
+/* ── Expanded/collapsible section ── */
+.expandedContent {
+  padding: 18px 0 26px;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.expandedLoading {
+  padding: 18px 0;
+  font-family: 'Roboto', sans-serif;
+  font-size: var(--fs-body);
+  color: var(--ink-400);
+}
+
+/* Inner grid: 6 columns matching design system */
+.innerGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1fr;
+  gap: 8px;
+}
+
+.innerHeader {
+  margin-bottom: 14px;
+}
+
+.innerRow {
+  padding: 8px 0;
+}
+
+.innerFooter {
+  padding: 14px 0 0;
+  margin-top: 6px;
+  border-top: 1px solid #efefef;
+}
+
+/* ── Delete modal body/footer ── */
+.deleteBody {
+  padding: 0 0 24px;
+  font-family: 'Roboto', sans-serif;
+  font-size: var(--fs-body);
+  color: var(--ink-650);
+  line-height: var(--lh-base);
+}
+
+.deleteFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 12px 0 4px;
+  border-top: 1px solid var(--line-150);
+  margin: 0 -18px -24px;
+  padding-left: 18px;
+  padding-right: 18px;
+}
