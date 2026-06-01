@@ -1,0 +1,288 @@
+.page {
+  min-height: calc(100vh - 87px);
+  background: var(--surface-50);
+}
+
+.loadingWrap {
+  display: flex;
+  justify-content: center;
+  padding: 80px;
+}
+
+/* ── Layout container ── */
+.container {
+  display: flex;
+  padding: 34px 48px;
+  gap: 0;
+  min-height: calc(100vh - 87px);
+}
+
+/* ═══════════════════════════════
+   Painel esquerdo — Produtos
+═══════════════════════════════ */
+.leftPanel {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.panelTitle {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  /* design usa 400, não bold */
+  font-size: 24px;
+  color: #000;
+  margin: 0 0 22px;
+}
+
+/* Linha de busca */
+.searchRow {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+}
+
+.searchField {
+  flex: 1;
+}
+
+.qtyField {
+  width: 140px;
+}
+
+/* Label de campo */
+.fieldLabel {
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000;
+  margin-bottom: 7px;
+}
+
+/* Input de texto */
+.textInput {
+  height: 44px;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 3px;
+  background: #fff;
+  border: 0.5px solid #C4C4C4;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.05);
+  padding: 0 14px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  color: #686868;
+  outline: none;
+  transition: border-color .15s;
+}
+
+.textInput:focus {
+  border: 1px solid #108158;
+}
+
+.textInput::placeholder {
+  color: #C4C4C4;
+  font-weight: 700;
+}
+
+/* Select */
+.selectInput {
+  height: 44px;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 3px;
+  background: #fff;
+  border: 0.5px solid #C4C4C4;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.05);
+  padding: 0 36px 0 14px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  color: #686868;
+  outline: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23888888' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  cursor: pointer;
+}
+
+.selectInput:focus {
+  border: 1px solid #108158;
+}
+
+/* Botão Adicionar */
+.addBtn {
+  height: 44px;
+  padding: 0 22px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #fff;
+  background: #00585E;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.05);
+  white-space: nowrap;
+  transition: background .12s, transform .06s;
+  flex-shrink: 0;
+}
+
+.addBtn:hover:not(:disabled) {
+  background: #01666D;
+}
+
+.addBtn:active:not(:disabled) {
+  background: #00474C;
+  transform: translateY(1px);
+}
+
+/* .addBtn:disabled { background: #9DC4B6; cursor: default; } */
+
+/* Campo NF */
+.nfRow {
+  margin-top: 24px;
+}
+
+/* Tabela de produtos adicionados */
+.tableHeader {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 32px;
+  gap: 8px;
+  margin-top: 40px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.thCell {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #000;
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 32px;
+  gap: 8px;
+  padding: 12px 0;
+  border-bottom: 1px solid #efefef;
+  align-items: center;
+}
+
+.tdCell {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  color: #000;
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  color: #A4A4A4;
+  cursor: pointer;
+  font-size: 13px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .12s;
+}
+
+.removeBtn:hover {
+  background: #EEC5C4;
+  color: #BE0000;
+}
+
+.emptyItems {
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  color: #A4A4A4;
+  padding: 22px 2px;
+}
+
+/* ── Divisor vertical ── */
+.divider {
+  width: 1px;
+  background: #C4C4C4;
+  align-self: stretch;
+  flex-shrink: 0;
+}
+
+/* ═══════════════════════════════
+   Painel direito — Dados da venda
+═══════════════════════════════ */
+.rightPanel {
+  width: 440px;
+  padding-left: 40px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.spacer {
+  height: 22px;
+}
+
+.totalSpacer {
+  flex: 1;
+  min-height: 50px;
+}
+
+.totalRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 14px 0 22px;
+  gap: 16px;
+}
+
+.totalLabel {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  color: #000;
+  white-space: nowrap;
+}
+
+.totalValue {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  color: #000;
+  white-space: nowrap;
+}
+
+.actionRow {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Ambos os botões são PrimaryButton — conforme design system */
+.primaryBtn {
+  height: 44px;
+  padding: 0 23px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #fff;
+  background: #00585E;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.05);
+  transition: background .12s, transform .06s;
+  white-space: nowrap;
+}
+
+.primaryBtn:hover:not(:disabled) {
+  background: #01666D;
+}
+
+.primaryBtn:active:not(:disabled) {
+  background: #00474C;
+  transform: translateY(1px);
+}
+
+/* .primaryBtn:disabled { background: #9DC4B6; cursor: default; } */
